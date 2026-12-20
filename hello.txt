@@ -4,4 +4,4 @@ I am learning software development.
 I am a student of Algozenith.
 
 Useful code 1
-Some wrong code 2
+Wrong code 2
