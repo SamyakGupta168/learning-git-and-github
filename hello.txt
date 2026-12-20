@@ -3,5 +3,5 @@ My age is 20.
 I am learning software development.
 I am a student of Algozenith.
 
-Some wrong code 1
+Useful code 1
 Some wrong code 2
