@@ -9,8 +9,6 @@ Some useful code 1
 
 Some useful code 2
 
-Testing line is added in helo2.txt.
-
 Testing will be done
 in this branch.
 
